@@ -21,4 +21,5 @@ The Machine Learning algorithm used to predict users enrollment is called Random
 * **requeriments.txt**: File that specify all dependencies that are needed to run script ().
 * **procfile**: https://devcenter.heroku.com/articles/procfile
 
-More information can be fount at: https://devcenter.heroku.com/articles/python-pip
+More information about running python scripts on heroku: https://devcenter.heroku.com/articles/python-pip
+Heroku Scheduler: https://elements.heroku.com/addons/scheduler
