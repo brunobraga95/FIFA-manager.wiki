@@ -13,4 +13,12 @@ The Machine Learning algorithm used to predict users enrollment is called Random
 
 ![Machine Learning Process](https://s3.amazonaws.com/brunobraga/main-script.png)
 
-* **main.py**: Actual Machine Learning Script that will retrieve and generate customers data **(Rules results)** and based on these data, train the model. 
+* **main.py**: Actual Machine Learning Script that will call other files to retrieve and generate customers data **(Rules results)** and based on these data, train the model and save result on a S3 Bucket. 
+
+### Other Files
+
+* **data.py**: This file will be called from main.py. Data.py make an API call to the back end to get the most recent 30 users. Then it checks which of these users still do not have their rules result on firebase, when it finds them, data.py generate these rules and save them on firebase. After having all users rules information, data.py will feed the model so it can be trained.  
+* **requeriments.txt**: File that specify all dependencies that are needed to run script ().
+* **procfile**: https://devcenter.heroku.com/articles/procfile
+
+More information can be fount at: https://devcenter.heroku.com/articles/python-pip
