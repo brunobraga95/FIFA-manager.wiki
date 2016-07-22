@@ -22,4 +22,5 @@ The Machine Learning algorithm used to predict users enrollment is called Random
 * **procfile**: https://devcenter.heroku.com/articles/procfile
 
 More information about running python scripts on heroku: https://devcenter.heroku.com/articles/python-pip
+
 Heroku Scheduler: https://elements.heroku.com/addons/scheduler
